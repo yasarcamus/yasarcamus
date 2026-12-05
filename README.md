@@ -1,20 +1,17 @@
 <div align="center">
 
-<img src="./assets/nothing-wojak.png" alt="would you look at the time - nothing o'clock" width="760" />
-
-</div>
+<img src="./assets/nothing-clock.gif" alt="well, would you look at the time" width="360" />
 
 <br/>
+<br/>
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-18181b?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-18181b?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-18181b?style=flat-square&logo=javascript&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-18181b?style=flat-square&logo=kotlin&logoColor=white)
-![React](https://img.shields.io/badge/React-18181b?style=flat-square&logo=react&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-18181b?style=flat-square&logo=blender&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-18181b?style=flat-square&logo=linux&logoColor=white)
+![Python](https://img.shields.io/badge/Python-162038?style=flat-square&logo=python&logoColor=c8d4e6)
+![TypeScript](https://img.shields.io/badge/TypeScript-162038?style=flat-square&logo=typescript&logoColor=c8d4e6)
+![JavaScript](https://img.shields.io/badge/JavaScript-162038?style=flat-square&logo=javascript&logoColor=c8d4e6)
+![Kotlin](https://img.shields.io/badge/Kotlin-162038?style=flat-square&logo=kotlin&logoColor=c8d4e6)
+![React](https://img.shields.io/badge/React-162038?style=flat-square&logo=react&logoColor=c8d4e6)
+![Blender](https://img.shields.io/badge/Blender-162038?style=flat-square&logo=blender&logoColor=c8d4e6)
+![Linux](https://img.shields.io/badge/Linux-162038?style=flat-square&logo=linux&logoColor=c8d4e6)
 
 </div>
 
@@ -37,5 +34,5 @@
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=views&color=18181b&style=flat-square" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=views&color=162038&style=flat-square" alt="views" />
 </div>
