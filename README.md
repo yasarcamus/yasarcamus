@@ -1,23 +1,50 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=22D3EE&center=true&vCenter=true&width=780&height=48&lines=hey%2C%20i%27m%20ya%C5%9Far;python%20%C2%B7%20typescript%20%C2%B7%20kotlin;raw%20cameras%20%C2%B7%20headless%203d%20%C2%B7%20fragrance%20tooling;building%20weird%20%26%20useful%20things%20out%20of%20curiosity" alt="Typing SVG" />
+<img src="./assets/hero.svg" alt="YASARCAMUS Arcade Banner" width="100%" />
 
-<img src="https://komarev.com/ghpvc/?username=yasarcamus&label=profile+views&color=7c3aed&style=flat-square" alt="profile views" />
+<br/>
+
+<img src="https://komarev.com/ghpvc/?username=yasarcamus&label=player+visits&color=7c3aed&style=for-the-badge" alt="player visits" />
+<img src="https://img.shields.io/badge/CLASS-SIDE--QUEST_COLLECTOR-06b6d4?style=for-the-badge" alt="class" />
+<img src="https://img.shields.io/badge/DIFFICULTY-CHAOTIC_GOOD-f43f5e?style=for-the-badge" alt="difficulty" />
 
 </div>
 
-```ansi
-[1;36m░▒▓ ▀▄▀ ▄▀█ ██▀ ▄▀█ █▀█ █▀▀ ▄▀█ █▀▄▀█ █░█ ██▀  ▁ ▂ ▄ ▅ ▆ ▇ █[0m
-[1;35m░▒▓ ░█░ █▀█ ▄▄█ █▀█ █▀▄ █▄▄ █▀█ █░░░█ █▄█ ▄▄█  █ ▇ ▆ ▅ ▄ ▂ ▁[0m
-```
+<br/>
 
 ```bash
-> boot sequence initiated ............ [ OK ]
-> loading  python · ts · kotlin ...... [ OK ]
-> mounting /home/yasar/workshop ...... [ OK ]
-> tuning   raw_camera + blender_3d ... [ OK ]
-> status   curiosity_engine .......... [ LIVE ]
+$ whoami
+yasar — professional side-quest collector & 3am prototype enjoyer
+
+$ tail -n 5 /var/log/brain.log
+[03:11] "what if i bypass my phone camera's over-processing?"   -> PureShot
+[03:14] "wait... headless blender inside github actions??"      -> neon_blender
+[03:18] "i need a digital lab for perfume formulas & batches"   -> atolye-app
+[03:21] "also track subscriptions from the terminal"            -> abonelik-hatirlatici
+[03:24] systemctl start sleep.service                           -> FAILED (unit not found)
 ```
+
+<div align="center">
+
+<img src="./assets/chaos-meter.svg" alt="Live Brain Telemetry" width="100%" />
+
+</div>
+
+---
+
+### 🎒 Inventory // Public Side-Quests
+
+| Rarity | Quest | Stack | What it actually does |
+| :--- | :--- | :---: | :--- |
+| ![EPIC](https://img.shields.io/badge/EPIC-7F52FF?style=flat-square) | **[PureShot](https://github.com/yasarcamus/PureShot)** | `Kotlin` | minimalist Android RAW camera app that nukes aggressive post-processing + manual ISO & shutter |
+| ![MYTHIC](https://img.shields.io/badge/MYTHIC-22D3EE?style=flat-square) | **[neon_blender](https://github.com/yasarcamus/neon_blender)** | `Python` | headless Blender 4.2 LTS 3D renders triggered straight via GitHub Actions (Cycles CPU + OpenImageDenoise) |
+| ![ALCHEMY](https://img.shields.io/badge/ALCHEMY-F43F5E?style=flat-square) | **[atolye-app](https://github.com/yasarcamus/atolye-app)** | `TypeScript` | perfume workshop studio for formulas, raw materials, and maceration batch tracking |
+| ![POTION](https://img.shields.io/badge/POTION-F59E0B?style=flat-square) | **[parfum-kuratoru2](https://github.com/yasarcamus/parfum-kuratoru2)** | `JavaScript` | personal fragrance curator & discovery web app ([v1 relic](https://github.com/yasarcamus/parfum-kuratoru)) |
+| ![UTILITY](https://img.shields.io/badge/UTILITY-10B981?style=flat-square) | **[abonelik-hatirlatici](https://github.com/yasarcamus/abonelik-hatirlatici)** | `Python` | lightweight CLI tool that yells before recurring subscriptions renew |
+
+---
+
+### 🕹️ Weapons of Choice
 
 <div align="center">
 
@@ -38,29 +65,29 @@
 
 ---
 
-### Selected Experiments
+### 🐍 Contribution Snake (live feeding ground)
 
-- **[PureShot](https://github.com/yasarcamus/PureShot)** ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) — minimalist Android RAW camera app bypassing aggressive post-processing with manual ISO & shutter controls
-- **[neon_blender](https://github.com/yasarcamus/neon_blender)** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) — headless Blender 4.2 LTS 3D render pipeline running via GitHub Actions (Cycles CPU + OpenImageDenoise)
-- **[atolye-app](https://github.com/yasarcamus/atolye-app)** ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) — perfume workshop tracker for formulas, raw ingredients, and maceration batches
-- **[parfum-kuratoru2](https://github.com/yasarcamus/parfum-kuratoru2)** ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) — personal fragrance curator & discovery web app ([v1 archive](https://github.com/yasarcamus/parfum-kuratoru))
-- **[abonelik-hatirlatici](https://github.com/yasarcamus/abonelik-hatirlatici)** ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) — lightweight CLI utility tracking recurring subscriptions with automated renewal alerts
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yasarcamus/yasarcamus/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/yasarcamus/yasarcamus/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/yasarcamus/yasarcamus/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
+</div>
 
 ---
 
 <div align="center">
 
-```ansi
-[1;36m┌────────────────────────────────────────────────────┐[0m
-[1;35m│  YASARCAMUS // WORKSHOP MONITOR  ·  online         │[0m
-[1;36m├────────────────────────────────────────────────────┤[0m
-[0;37m│  mode     │  experiment · build · iterate          │[0m
-[0;37m│  stack    │  python · typescript · kotlin          │[0m
-[0;37m│  craft    │  raw cameras · scents · headless 3d    │[0m
-[1;32m│  signal   │  active [▓▓▓▓▓▓▓▓▓░] 94%               │[0m
-[1;35m└────────────────────────────────────────────────────┘[0m
+<details>
+<summary><b>⚠️ DO NOT CLICK THIS</b></summary>
+<br/>
+
+```text
+   /\_/  ( o.o )   "told you not to click it.
+   > ^ <     now you legally owe a ⭐ to a random repo."
 ```
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=13&duration=3600&pause=1800&color=A855F7&center=true&vCenter=true&width=480&height=32&lines=thanks%20for%20stopping%20by;more%20experiments%20incoming..." alt="Footer Typing SVG" />
+</details>
 
 </div>
