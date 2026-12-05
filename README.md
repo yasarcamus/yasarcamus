@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/nothing-clock-v2.svg" alt="Nothing O'Clock" width="100%" />
+<img src="./assets/nothing-wojak.png" alt="would you look at the time - nothing o'clock" width="760" />
 
 </div>
 
@@ -37,5 +37,5 @@
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=views&color=dc2626&style=flat-square" alt="views" />
+  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=views&color=18181b&style=flat-square" alt="views" />
 </div>
