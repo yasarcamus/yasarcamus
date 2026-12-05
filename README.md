@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="YASARCAMUS RAW Camera Viewfinder" width="100%" />
+<img src="./assets/hero.svg" alt="YASARCAMUS - Nothing O'Clock" width="100%" />
 
 <br/>
 
