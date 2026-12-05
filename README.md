@@ -1,20 +1,26 @@
 <div align="center">
 
-<img src="./assets/chuds-law-v2.jpg" alt="well, would you look at the time — happenings: 0" width="100%" />
+<img src="./assets/nothing-clock.gif" alt="well, would you look at the time" width="360" />
 
 <br/>
+<br/>
 
-<img src="./assets/consult-the-graph-v2.svg" alt="chud's law — please consult the graph" width="100%" />
+![Python](https://img.shields.io/badge/Python-162038?style=flat-square&logo=python&logoColor=c8d4e6)
+![TypeScript](https://img.shields.io/badge/TypeScript-162038?style=flat-square&logo=typescript&logoColor=c8d4e6)
+![JavaScript](https://img.shields.io/badge/JavaScript-162038?style=flat-square&logo=javascript&logoColor=c8d4e6)
+![Kotlin](https://img.shields.io/badge/Kotlin-162038?style=flat-square&logo=kotlin&logoColor=c8d4e6)
+![React](https://img.shields.io/badge/React-162038?style=flat-square&logo=react&logoColor=c8d4e6)
+![Blender](https://img.shields.io/badge/Blender-162038?style=flat-square&logo=blender&logoColor=c8d4e6)
 
 </div>
 
-### `00:00` · alleged happenings
+---
 
-- **`00:00`** · **[PureShot](https://github.com/yasarcamus/PureShot)** (`kotlin`) — stripped all post-processing from Android camera until nothing remained
-- **`00:00`** · **[neon_blender](https://github.com/yasarcamus/neon_blender)** (`python`) — headless Blender 4.2 renders running in GitHub Actions while nobody watches
-- **`00:00`** · **[atolye-app](https://github.com/yasarcamus/atolye-app)** (`typescript`) — perfume formulas & maceration batches aging quietly in the dark
-- **`00:00`** · **[parfum-kuratoru2](https://github.com/yasarcamus/parfum-kuratoru2)** (`javascript`) — personal fragrance curator web app
-- **`00:00`** · **[abonelik-hatirlatici](https://github.com/yasarcamus/abonelik-hatirlatici)** (`python`) — CLI that warns you before recurring bills silently happen
+- **[PureShot](https://github.com/yasarcamus/PureShot)** — minimalist Android RAW camera app with manual ISO & shutter
+- **[neon_blender](https://github.com/yasarcamus/neon_blender)** — headless Blender 4.2 renders via GitHub Actions
+- **[atolye-app](https://github.com/yasarcamus/atolye-app)** — perfume workshop tracker for formulas & maceration batches
+- **[parfum-kuratoru2](https://github.com/yasarcamus/parfum-kuratoru2)** — personal fragrance curator web app
+- **[abonelik-hatirlatici](https://github.com/yasarcamus/abonelik-hatirlatici)** — CLI tool for tracking recurring subscriptions
 
 ---
 
@@ -27,5 +33,5 @@
 
   <br/>
 
-  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=consultations&color=1b2e52&style=flat-square" alt="consultations" />
+  <img src="https://komarev.com/ghpvc/?username=yasarcamus&label=views&color=162038&style=flat-square" alt="views" />
 </div>
