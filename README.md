@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./assets/chuds-law-banner.jpg" alt="well, would you look at the time — happenings: 0" width="100%" />
+<img src="./assets/chuds-law-v2.jpg" alt="well, would you look at the time — happenings: 0" width="100%" />
 
 <br/>
 
-<img src="./assets/consult-the-graph.svg" alt="chud's law — please consult the graph" width="100%" />
+<img src="./assets/consult-the-graph-v2.svg" alt="chud's law — please consult the graph" width="100%" />
 
 </div>
 

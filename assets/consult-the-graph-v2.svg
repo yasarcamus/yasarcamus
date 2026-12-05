@@ -85,6 +85,6 @@
 
   <!-- Footer lore stack line (replaces generic badge wall) -->
   <line x1="20" y1="170" x2="820" y2="170" stroke="#1a294d" stroke-width="1"/>
-  <text x="24" y="188" fill="#a9b7cb" font-size="10.5" class="mono">tools used for building nothing: <tspan fill="#d7c698" font-weight="700">python · typescript · javascript · kotlin · react · blender · linux</tspan></text>
+  <text x="24" y="188" fill="#a9b7cb" font-size="10.5" class="mono">tools used for building nothing: <tspan fill="#d7c698" font-weight="700">python · typescript · javascript · kotlin · react · blender</tspan></text>
   <text x="816" y="188" text-anchor="end" fill="#839883" font-size="10" font-weight="700" class="mono">VERDICT: NOTHING</text>
 </svg>
