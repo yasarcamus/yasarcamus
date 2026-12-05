@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="YASARCAMUS Arcade Banner" width="100%" />
+<img src="./assets/hero.svg" alt="YASARCAMUS RAW Camera Viewfinder" width="100%" />
 
 <br/>
 
